@@ -1,0 +1,8 @@
+streamlit>=1.30
+torch>=2.0
+numpy
+pandas
+plotly
+matplotlib
+scikit-learn
+yfinance
